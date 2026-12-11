@@ -1,0 +1,38 @@
+:root {
+  /* paper & ink, taken from the course illustration */
+  --paper: #ffffff;
+  --canvas: #f7f8f5;
+  --ink: #1d1d1b;
+  --ink-2: #494945;
+  --muted: #8a8a84;
+  --line: #e7e6e0;
+  --line-2: #efeee9;
+
+  /* greens, ochre, bark and sky from the landscape */
+  --leaf: #4d7d36;
+  --leaf-deep: #2f5a2b;
+  --leaf-wash: #eef3e4;
+  --fairway: #eceea4;
+  --ochre: #c9a73f;
+  --bark: #8d6f4f;
+  --sky: #7fa3b4;
+  --sand: #ece6d6;
+
+  --c-protein: #5f8f3e;
+  --c-carbs: #d3b24a;
+  --c-fat: #9b7a56;
+  --c-fiber: #86a9b8;
+
+  --danger: #b3261e;
+  --danger-wash: #fdf1ef;
+
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Newsreader Variable', 'Newsreader', Georgia, 'Times New Roman', serif;
+
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+
+  --shadow-card: 0 0 0 1px rgba(30, 40, 20, 0.04), 0 1px 2px rgba(30, 40, 20, 0.05), 0 14px 40px -14px rgba(40, 55, 25, 0.22);
+  --shadow-pop: 0 0 0 1px rgba(30, 40, 20, 0.05), 0 24px 60px -12px rgba(30, 45, 20, 0.35);
+}

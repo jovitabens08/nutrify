@@ -1,0 +1,24 @@
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfcfc 38%, #f1f6f7 100%);
+}
+.scene .landscape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* app pages: same picture, a little calmer so cards and text stay in front */
+.scene--quiet .landscape { opacity: 0.8; }
+.scene--quiet::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.12) 70%);
+}
