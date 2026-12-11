@@ -8,6 +8,7 @@ const foodRouter = require('./routes/foodRouter');
 
 //Creating server
 const app = express()
+app.set('trust proxy', 1);
 
 //Applying middleware and security to all routes
 app.use(express.json());
